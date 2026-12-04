@@ -127,6 +127,7 @@ Voir `docs/REPARTITION_EQUIPE.md` et `docs/DEMO_10_MINUTES.md`.
 Le rapport final de 15–20 pages doit expliquer l'architecture, les étapes, les branches, les PR, Docker, les 3 pipelines, la parallelisation, les logs, les artefacts et les exécutions **réellement effectuées**. Les captures Jenkins ne sont pas incluses ici : elles devront être prises sur votre propre environnement.
 
 ## Structure
+# test validé
 
 ```text
 QuizFlow_Projet_DevOps/
